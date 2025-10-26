@@ -1,0 +1,22 @@
+
+
+*{
+    font-family:sans-serif;
+    text-align: center;
+}
+
+h1 ,h3{
+   letter-spacing: 9px ; 
+   text-transform:uppercase ;  
+}   
+form input{  
+    background-color: white ; 
+    margin-right: 5px ; 
+    cursor:  pointer;
+} 
+
+
+p{
+    font-size: small; 
+    font-weight: 700 ;
+}
